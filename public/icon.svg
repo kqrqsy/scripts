@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- スクリプトクエストのアイコン：夜空の背景に、{ } を刻んだ金色の盾 -->
+  <rect width="512" height="512" fill="#1b1a2e"/>
+  <circle cx="96" cy="92" r="4" fill="#f4e3b5" opacity=".7"/>
+  <circle cx="420" cy="120" r="3" fill="#f4e3b5" opacity=".6"/>
+  <circle cx="400" cy="420" r="4" fill="#f4e3b5" opacity=".5"/>
+  <circle cx="110" cy="400" r="3" fill="#f4e3b5" opacity=".6"/>
+  <path d="M256 104 L384 146 C384 250 360 352 256 412 C152 352 128 250 128 146 Z" fill="#e8b84a" stroke="#8a5a14" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M256 128 L362 164 C360 252 340 334 256 386 C172 334 152 252 150 164 Z" fill="#f3cd6d"/>
+  <g fill="none" stroke="#2a2440" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M228 186 C206 186 204 198 204 218 L204 242 C204 256 196 264 184 264 C196 264 204 272 204 286 L204 310 C204 330 206 342 228 342"/>
+    <path d="M284 186 C306 186 308 198 308 218 L308 242 C308 256 316 264 328 264 C316 264 308 272 308 286 L308 310 C308 330 306 342 284 342"/>
+  </g>
+</svg>
